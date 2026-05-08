@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DomainSearch</string>
+    <string name="app_name_ru">Поиск по домену</string>
+    <string name="login">Логин</string>
+    <string name="password">Пароль</string>
+    <string name="login_button">Авторизоваться</string>
+    <string name="login_error">Ошибка при входе</string>
+    <string name="name">Работу выполнил: \n Куприянов Егор Николаевич \n Группа: РИБО-04-24</string>
+    <string name="share_list">Поделиться списком</string>
+    <string name="search">Найти</string>
+    <string name="search_hint">Введите текст для поиска</string>
+</resources>
